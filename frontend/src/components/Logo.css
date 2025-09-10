@@ -1,0 +1,120 @@
+/* Logo Styles */
+.logo {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+}
+
+.logo-svg {
+  flex-shrink: 0;
+}
+
+/* Logo Sizes */
+.logo-small .logo-svg {
+  width: 40px;
+  height: 40px;
+}
+
+.logo-medium .logo-svg {
+  width: 60px;
+  height: 60px;
+}
+
+.logo-large .logo-svg {
+  width: 80px;
+  height: 80px;
+}
+
+.logo-xlarge .logo-svg {
+  width: 120px;
+  height: 120px;
+}
+
+/* Logo Text Styles */
+.logo-text-main {
+  font-family: var(--font-heading);
+  font-size: 16px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.logo-text-sub {
+  font-family: var(--font-primary);
+  font-size: 8px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.logo-title {
+  font-family: var(--font-heading);
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--primary-color);
+  margin: 0;
+  line-height: 1.1;
+}
+
+.logo-subtitle {
+  font-family: var(--font-primary);
+  font-size: 0.8rem;
+  color: var(--gray-600);
+  margin: 0;
+  font-weight: 500;
+}
+
+/* Logo variants */
+.logo.logo-small .logo-title {
+  font-size: 1rem;
+}
+
+.logo.logo-small .logo-subtitle {
+  font-size: 0.7rem;
+}
+
+.logo.logo-large .logo-title {
+  font-size: 1.5rem;
+}
+
+.logo.logo-large .logo-subtitle {
+  font-size: 0.9rem;
+}
+
+.logo.logo-xlarge .logo-title {
+  font-size: 2rem;
+}
+
+.logo.logo-xlarge .logo-subtitle {
+  font-size: 1.1rem;
+}
+
+/* Logo animations */
+.logo-svg {
+  transition: transform var(--transition-normal);
+}
+
+.logo:hover .logo-svg {
+  transform: scale(1.05);
+}
+
+/* Logo watermark (semi-transparent) */
+.logo-watermark {
+  position: absolute;
+  opacity: 0.05;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.logo-watermark.logo-watermark-large {
+  width: 300px;
+  height: 300px;
+}
+
+.logo-watermark.logo-watermark-medium {
+  width: 200px;
+  height: 200px;
+}
+
+.logo-watermark.logo-watermark-small {
+  width: 100px;
+  height: 100px;
+}
